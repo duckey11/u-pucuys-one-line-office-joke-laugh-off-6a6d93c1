@@ -10,7 +10,7 @@ import os
 
 JOKE = (
     "I bought a desk plant so I'd have something alive to talk to "
-    "at work, but HR already emailed it the wellness survey."
+    "at work, but HR already emailed it the burnout survey."
 )
 
 
